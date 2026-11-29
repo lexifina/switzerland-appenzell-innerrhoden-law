@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T08:33:55Z",
+ "generated": "2026-11-29T06:57:44Z",
  "latest": {
   "lexwork-appenzell-innerrhoden|switzerland/appenzell-innerrhoden/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 62,
+    "checked": 63,
     "current": 406,
     "gone": 0,
     "held": 406,
@@ -23,26 +23,26 @@
     "repo": 406,
     "source_in_scope": 406
    },
-   "check_id": "ch-lexwork-appenzell-innerrhoden-20261128T054021Z",
+   "check_id": "ch-lexwork-appenzell-innerrhoden-20261129T053224Z",
    "commits": null,
    "corpus": "switzerland/appenzell-innerrhoden/acts",
    "error": null,
-   "finished": "2026-11-28T05:42:39Z",
+   "finished": "2026-11-29T05:34:45Z",
    "flags": [
     {
-     "detail": "5 of 102 texts differ from the source",
+     "detail": "5 of 120 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 7,
-   "note": "ai.clex.ch: index of 421 acts (421 in force); held 406; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 7 published only as PDF; 62 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "ai.clex.ch: index of 421 acts (421 in force); held 406; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 7 published only as PDF; 63 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 130,
+   "requests": 132,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "421 entries, 421 in force (ai.clex.ch)",
    "source": "lexwork-appenzell-innerrhoden",
-   "started": "2026-11-28T05:40:21Z",
+   "started": "2026-11-29T05:32:24Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -74,12 +74,12 @@
      "640.011 (640-011-stkb-steuern): 2020-01-01, 2024-01-01"
     ],
     "held": 406,
-    "method": "each act compared this check (62 of 406: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ai.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (63 of 406: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ai.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 62,
-    "versions_checked": 102,
+    "swept": 63,
+    "versions_checked": 120,
     "versions_differ": 5
    }
   }
