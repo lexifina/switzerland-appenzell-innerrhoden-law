@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Appenzell Innerrhoden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-29 05:34 UTC, Appenzell Innerrhoden: Systematische Sammlung (ai.clex.ch): 132 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 7 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-11-30 05:39 UTC, Appenzell Innerrhoden: Systematische Sammlung (ai.clex.ch): 304 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 12 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Appenzell Innerrhoden: Systematische Sammlung (ai.clex.ch)](https://ai.clex.ch/) | `<act>/` | täglich | 2026-11-29 05:34 UTC | keine Änderung | beobachtet |
+| [Appenzell Innerrhoden: Systematische Sammlung (ai.clex.ch)](https://ai.clex.ch/) | `<act>/` | täglich | 2026-11-30 05:39 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 05:33](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261130t053350z) | lexwork-appenzell-innerrhoden | 304 | 0 | 0 | 0 | 12 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-29 05:32](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261129t053224z) | lexwork-appenzell-innerrhoden | 132 | 0 | 0 | 0 | 7 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-28 05:40](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261128t054021z) | lexwork-appenzell-innerrhoden | 130 | 0 | 0 | 0 | 7 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-27 05:41](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261127t054121z) | lexwork-appenzell-innerrhoden | 143 | 0 | 1 | 0 | 9 (0) | Änderungen gefunden `verify-differ` | — |
