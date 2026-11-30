@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:57:44Z",
+ "generated": "2026-11-30T07:03:16Z",
  "latest": {
   "lexwork-appenzell-innerrhoden|switzerland/appenzell-innerrhoden/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 406,
     "source_in_scope": 406
    },
-   "check_id": "ch-lexwork-appenzell-innerrhoden-20261129T053224Z",
+   "check_id": "ch-lexwork-appenzell-innerrhoden-20261130T053350Z",
    "commits": null,
    "corpus": "switzerland/appenzell-innerrhoden/acts",
    "error": null,
-   "finished": "2026-11-29T05:34:45Z",
+   "finished": "2026-11-30T05:39:05Z",
    "flags": [
     {
-     "detail": "5 of 120 texts differ from the source",
+     "detail": "10 of 153 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 7,
+   "gap": 12,
    "note": "ai.clex.ch: index of 421 acts (421 in force); held 406; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 7 published only as PDF; 63 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 132,
+   "requests": 304,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "421 entries, 421 in force (ai.clex.ch)",
    "source": "lexwork-appenzell-innerrhoden",
-   "started": "2026-11-29T05:32:24Z",
+   "started": "2026-11-30T05:33:50Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,11 +67,14 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "160.010 (160-010-vua): 2018-01-01",
+     "170.010 (170-010-behv): 2022-01-01",
+     "172.110 (172-110-depv): 2014-12-01",
+     "172.111 (172-111-stkb-dep): 2018-01-01",
+     "172.311 (172-311-stkb-pev): 2019-01-01",
      "832.501 (832-501-stkb-ipv): 2019-01-01",
      "800.011 (800-011-stkb-pflegefinanzierung): 2018-01-01",
-     "811.002 (811-002-stkb-andere-gesundheitsberufe): 2019-01-01",
-     "640.000 (640-000-stg): 2017-10-23",
-     "640.011 (640-011-stkb-steuern): 2020-01-01, 2024-01-01"
+     "811.002 (811-002-stkb-andere-gesundheitsberufe): 2019-01-01"
     ],
     "held": 406,
     "method": "each act compared this check (63 of 406: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ai.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
@@ -79,8 +82,8 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 63,
-    "versions_checked": 120,
-    "versions_differ": 5
+    "versions_checked": 153,
+    "versions_differ": 10
    }
   }
  },
