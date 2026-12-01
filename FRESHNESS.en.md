@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Appenzell Innerrhoden: systematic collection (ai.clex.ch) · `switzerland/appenzell-innerrhoden/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-30 05:39 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-01 05:46 UTC**.
 - Acts held here: 406; current at the source: 406; changed at the source since the version held here: 0; no longer at the source: 0.
-- Compared with the source in this read: 63 of the 406 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 12 (held here, no longer at the source: 7, in force later: 5); with no reason: 0.
+- Compared with the source in this read: 68 of the 406 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 8 (held here, no longer at the source: 7, in force later: 1); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
