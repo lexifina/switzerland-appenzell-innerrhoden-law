@@ -1,6 +1,6 @@
 # How this repository was made (Appenzell Innerrhoden)
 
-This file is written by the build on 2026-11-25, the day the source data was retrieved.
+This file is written by the build on 2026-12-04, the day the source data was retrieved.
 
 ## Sources
 
@@ -341,7 +341,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `731-910` | Vertrag zwischen den St. Gallisch-Appenzellischen Kraftwerken AG, St. Gallen im Nachstehenden «SAK» genannt und dem Kanton Appenzell I. Rh. im Nachstehenden «Kanton» genannt betreffend Beitritt des Kantons Appenzell I. Rh. zu den SAK | 1 | 2004-10-25 to 2004-10-25 |
 | `740-301-stkb-bkov` | Standeskommissionsbeschluss über die Bezirkskosten für den öffentlichen Verkehr | 1 | 2022-01-01 to 2022-01-01 |
 | `741-011` | Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben | 4 | 2020-01-01 to 2026-01-01 |
-| `741-012-stkb-parkgebuhren` | Standeskommissionsbeschluss über das gebührenpflichtige Parkieren | 8 | 2016-10-01 to 2026-05-01 |
+| `741-012-stkb-parkgebuhren` | Standeskommissionsbeschluss über das gebührenpflichtige Parkieren | 9 | 2016-10-01 to 2026-12-01 |
 | `741-013-stkb-uberschuss-strassenrechnung` | Standeskommissionsbeschluss über die Verwendung des Überschusses aus der Strassenrechnung | 1 | 2020-01-01 to 2020-01-01 |
 | `741-014` | Standeskommissionsbeschluss über die Schiffsführerausweise | 1 | 2026-01-01 to 2026-01-01 |
 | `800-011-stkb-pflegefinanzierung` | Standeskommissionsbeschluss über die Pflegefinanzierung | 5 | 2018-01-01 to 2026-04-01 |
@@ -421,21 +421,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `963-113` | Kaminfegerordnung | 1 | 2022-10-17 to 2022-10-17 |
 | `963-401` | Standeskommissionsbeschluss über den Elementarschaden-Hilfsfonds | 1 | 2014-04-08 to 2014-04-08 |
 
-The build made 667 commits:
+The build made 668 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 247 | baseline texts where the record starts |
-| 420 | named laws, court decisions and treaties |
+| 421 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 1 commits on the branch `zukunft`: laws not yet in force on 2026-11-25.
+- 1 commits on the branch `zukunft`: laws not yet in force on 2026-12-04.
 - 9 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 779 laws in the record.
-- 1084 tags.
+- 780 laws in the record.
+- 1086 tags.
 
 ## Dates
 
@@ -447,7 +447,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `f670328940558107da3c783e86ebcd78fba5f863a8408092e2f8e62d94c297df` (5715059 bytes).
+- Corpus: sha256 `d6de7c931b2e137405150a640c6456555721723724a1deb985040916247864e3` (5737057 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
