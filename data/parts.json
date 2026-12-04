@@ -445,6 +445,12 @@
     "963-401"
    ],
    "sha256": "ea3262e07d9e978ff061650de411b715f0b2f4dd40dc5f7a042ceb87bf74f6d4"
+  },
+  "95-watch-20261204-001.json": {
+   "acts": [
+    "741-012-stkb-parkgebuhren"
+   ],
+   "sha256": "0115e008c80adc3031a4b03c997cdb09944800c2c18be149c575ea1eb549bdaa"
   }
  },
  "schema": 1

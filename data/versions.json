@@ -7692,12 +7692,21 @@
     },
     {
      "from": "2026-05-01",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-11-30",
+     "status": "replaced",
      "text_as_of": null,
      "units": 14,
      "source_url": "https://ai.clex.ch/api/de/texts_of_law/741.012/versions/2451",
      "sha256": "b99de5da00d877e8fb2fc8fb46f8d7c624ceb016f01a21adb96934d9ace00e5c"
+    },
+    {
+     "from": "2026-12-01",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 14,
+     "source_url": "https://ai.clex.ch/api/de/texts_of_law/741.012",
+     "sha256": "d95987b51676de6c0298eed418dfa8b0d811a261e8fb31537be3537770f786d4"
     }
    ]
   },
