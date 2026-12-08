@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Appenzell Innerrhoden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:42 UTC, Appenzell Innerrhoden: systematic collection (ai.clex.ch): 73 addresses read; 0 added, 0 changed, 0 removed; no change; 12 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-08 05:44 UTC, Appenzell Innerrhoden: systematic collection (ai.clex.ch): 78 addresses read; 0 added, 0 changed, 0 removed; no change; 8 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Appenzell Innerrhoden: systematic collection (ai.clex.ch)](https://ai.clex.ch/) | `<act>/` | daily | 2026-12-07 05:42 UTC | no change | watched |
+| [Appenzell Innerrhoden: systematic collection (ai.clex.ch)](https://ai.clex.ch/) | `<act>/` | daily | 2026-12-08 05:44 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:43](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261208t054306z) | lexwork-appenzell-innerrhoden | 78 | 0 | 0 | 0 | 8 (0) | no change `verify-differ` | — |
 | [2026-12-07 05:40](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261207t054059z) | lexwork-appenzell-innerrhoden | 73 | 0 | 0 | 0 | 12 (0) | no change `verify-differ` | — |
 | [2026-12-06 05:46](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261206t054646z) | lexwork-appenzell-innerrhoden | 78 | 0 | 0 | 0 | 8 (0) | no change `verify-differ` | — |
 | [2026-12-05 05:37](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261205t053736z) | lexwork-appenzell-innerrhoden | 77 | 0 | 0 | 0 | 8 (0) | no change `verify-differ` | — |
