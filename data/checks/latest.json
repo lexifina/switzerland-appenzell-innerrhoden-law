@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:22:08Z",
+ "generated": "2026-12-10T00:53:21Z",
  "latest": {
   "lexwork-appenzell-innerrhoden|switzerland/appenzell-innerrhoden/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 406,
     "source_in_scope": 406
    },
-   "check_id": "ch-lexwork-appenzell-innerrhoden-20261209T153854Z",
+   "check_id": "ch-lexwork-appenzell-innerrhoden-20261210T000548Z",
    "commits": null,
    "corpus": "switzerland/appenzell-innerrhoden/acts",
    "error": null,
-   "finished": "2026-12-09T15:40:26Z",
+   "finished": "2026-12-10T00:07:30Z",
    "flags": [
     {
-     "detail": "12 of 167 texts differ from the source",
+     "detail": "12 of 162 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 8,
+   "gap": 11,
    "note": "ai.clex.ch: index of 421 acts (421 in force); held 406; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 7 published only as PDF; 68 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 76,
+   "requests": 79,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "421 entries, 421 in force (ai.clex.ch)",
    "source": "lexwork-appenzell-innerrhoden",
-   "started": "2026-12-09T15:38:54Z",
+   "started": "2026-12-10T00:05:48Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,14 +67,14 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "640.000 (640-000-stg): 2017-10-23",
+     "640.011 (640-011-stkb-steuern): 2020-01-01, 2024-01-01",
      "411.011 (411-011-stkb-schg): 2018-08-01, 2022-08-01, 2023-08-01",
      "411.012 (411-012-lskb-schg): 2018-08-01",
      "160.010 (160-010-vua): 2018-01-01",
      "170.010 (170-010-behv): 2022-01-01",
      "172.110 (172-110-depv): 2014-12-01",
-     "172.111 (172-111-stkb-dep): 2018-01-01",
-     "172.311 (172-311-stkb-pev): 2019-01-01",
-     "832.501 (832-501-stkb-ipv): 2019-01-01"
+     "172.111 (172-111-stkb-dep): 2018-01-01"
     ],
     "held": 406,
     "method": "each act compared this check (68 of 406: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ai.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
@@ -82,7 +82,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 68,
-    "versions_checked": 167,
+    "versions_checked": 162,
     "versions_differ": 12
    }
   }
