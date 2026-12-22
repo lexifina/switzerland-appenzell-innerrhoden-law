@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Appenzell Innerrhoden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-21 15:06 UTC, Appenzell Innerrhoden: Systematische Sammlung (ai.clex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-22 15:06 UTC, Appenzell Innerrhoden: Systematische Sammlung (ai.clex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t150644z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t140922z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t130901z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 12:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t120901z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 11:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t110931z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 10:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t100916z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 09:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t090916z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 08:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t080901z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 05:19](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t051910z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 15:06](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261221t150612z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 14:06](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261221t140619z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 13:06](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261221t130613z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
