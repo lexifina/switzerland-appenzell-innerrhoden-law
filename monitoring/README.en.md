@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Appenzell Innerrhoden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Appenzell Innerrhoden: systematic collection (ai.clex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:24 UTC, Appenzell Innerrhoden: systematic collection (ai.clex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261226t212423z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261223t080903z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261223t051940z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t150644z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t140922z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-appenzell-innerrhoden-20261222t130901z) | lexwork-appenzell-innerrhoden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,11 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:32](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261129t053224z) | lexwork-appenzell-innerrhoden | 132 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
 | [2026-11-28 05:40](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261128t054021z) | lexwork-appenzell-innerrhoden | 130 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
 | [2026-11-27 05:41](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261127t054121z) | lexwork-appenzell-innerrhoden | 143 | 0 | 1 | 0 | 9 (0) | changes found `verify-differ` | — |
-| [2026-11-26 05:39](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261126t053947z) | lexwork-appenzell-innerrhoden | 154 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
-| [2026-11-25 05:45](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261125t054516z) | lexwork-appenzell-innerrhoden | 248 | 123 | 0 | 0 | 7 (0) | changes found `verify-differ` | [213](https://github.com/lexifina/switzerland-appenzell-innerrhoden-law/compare/5978e889beeb...ffc23308e77b) |
-| [2026-11-24 14:30](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261124t143026z) | lexwork-appenzell-innerrhoden | 174 | 123 | 1 | 0 | 131 (0) | the check failed | — |
-| [2026-11-24 12:54](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261124t125448z) | lexwork-appenzell-innerrhoden | 167 | 123 | 0 | 0 | 130 (0) | the check failed | — |
-| [2026-11-24 11:51](checks/2026-11.md#ch-lexwork-appenzell-innerrhoden-20261124t115103z) | lexwork-appenzell-innerrhoden | 493 | 130 | 0 | 0 | 135 (0) | the check failed | — |
 
 ## Check it yourself
 
