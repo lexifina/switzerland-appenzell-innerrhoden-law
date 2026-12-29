@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "101-000",
-   "path": "101-000",
+   "path": "1/101-000",
    "id": null,
    "eli": null,
    "title": "Verfassung für den Eidgenössischen Stand Appenzell I. Rh.",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "142-500-integrationsgesetz-intg",
-   "path": "142-500-integrationsgesetz-intg",
+   "path": "1/142-500-integrationsgesetz-intg",
    "id": "cGS, Beschluss vom 2009-04-26",
    "eli": null,
    "title": "Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen und Ausländer",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "172-600-verwvg",
-   "path": "172-600-verwvg",
+   "path": "1/172-600-verwvg",
    "id": null,
    "eli": null,
    "title": "Verwaltungsverfahrensgesetz",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "172-700-frig",
-   "path": "172-700-frig",
+   "path": "1/172-700-frig",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Fristenlauf",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "172-800-diag",
-   "path": "172-800-diag",
+   "path": "1/172-800-diag",
    "id": null,
    "eli": null,
    "title": "Datenschutz-, Informations- und Archivgesetz",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "173-000-gog",
-   "path": "173-000-gog",
+   "path": "1/173-000-gog",
    "id": null,
    "eli": null,
    "title": "Gerichtsorganisationsgesetz",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "173-400-verwgg",
-   "path": "173-400-verwgg",
+   "path": "1/173-400-verwgg",
    "id": null,
    "eli": null,
    "title": "Verwaltungsgerichtsgesetz",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "175-600-fusionsgesetz-fusg",
-   "path": "175-600-fusionsgesetz-fusg",
+   "path": "1/175-600-fusionsgesetz-fusg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Fusion von Bezirken und Schulgemeinden",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "177-000-anwg",
-   "path": "177-000-anwg",
+   "path": "1/177-000-anwg",
    "id": null,
    "eli": null,
    "title": "Anwaltsgesetz",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "211-000-eg-zgb",
-   "path": "211-000-eg-zgb",
+   "path": "2/211-000-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "211-400-zeddelgesetz-zeg",
-   "path": "211-400-zeddelgesetz-zeg",
+   "path": "2/211-400-zeddelgesetz-zeg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verpfändung der Liegenschaften",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "211-500-eg-bewg",
-   "path": "211-500-eg-bewg",
+   "path": "2/211-500-eg-bewg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "211-600-geodg",
-   "path": "211-600-geodg",
+   "path": "2/211-600-geodg",
    "id": "cGS, Beschluss vom 2011-05-01",
    "eli": null,
    "title": "Geodatengesetz",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "280-100-eg-schkg",
-   "path": "280-100-eg-schkg",
+   "path": "2/280-100-eg-schkg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "311-000-uestg",
-   "path": "311-000-uestg",
+   "path": "3/311-000-uestg",
    "id": null,
    "eli": null,
    "title": "Übertretungsstrafgesetz",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "411-000-schg",
-   "path": "411-000-schg",
+   "path": "4/411-000-schg",
    "id": null,
    "eli": null,
    "title": "Schulgesetz",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "413-000-eg-bbg",
-   "path": "413-000-eg-bbg",
+   "path": "4/413-000-eg-bbg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Berufsbildung",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "414-100",
-   "path": "414-100",
+   "path": "4/414-100",
    "id": null,
    "eli": null,
    "title": "Gesetz über Kostenbeiträge an kantonale Hochschulen",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "415-000-sportg",
-   "path": "415-000-sportg",
+   "path": "4/415-000-sportg",
    "id": null,
    "eli": null,
    "title": "Sportgesetz",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "416-000-ausbg",
-   "path": "416-000-ausbg",
+   "path": "4/416-000-ausbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Ausbildungsbeiträge",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "442-000",
-   "path": "442-000",
+   "path": "4/442-000",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden»",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "442-100",
-   "path": "442-100",
+   "path": "4/442-100",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Errichtung einer Innerrhoder Kunststiftung",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "446-000",
-   "path": "446-000",
+   "path": "4/446-000",
    "id": null,
    "eli": null,
    "title": "Kulturgesetz",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "520-000-eg-bzg",
-   "path": "520-000-eg-bzg",
+   "path": "5/520-000-eg-bzg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz sowie zum Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "550-000-polg",
-   "path": "550-000-polg",
+   "path": "5/550-000-polg",
    "id": null,
    "eli": null,
    "title": "Polizeigesetz",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "560-100-hug",
-   "path": "560-100-hug",
+   "path": "5/560-100-hug",
    "id": null,
    "eli": null,
    "title": "Hundegesetz",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "613-000-fag",
-   "path": "613-000-fag",
+   "path": "6/613-000-fag",
    "id": null,
    "eli": null,
    "title": "Finanzausgleichsgesetz",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "640-000-stg",
-   "path": "640-000-stg",
+   "path": "6/640-000-stg",
    "id": null,
    "eli": null,
    "title": "Steuergesetz",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "685-000-gnu",
-   "path": "685-000-gnu",
+   "path": "6/685-000-gnu",
    "id": "cGS, Beschluss vom 2018-04-29",
    "eli": null,
    "title": "Gesetz über die Nutzung des Untergrundes",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "688-000",
-   "path": "688-000",
+   "path": "6/688-000",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Versorgung mit Radio- und Fernsehprogrammen",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "700-000-baug",
-   "path": "700-000-baug",
+   "path": "7/700-000-baug",
    "id": null,
    "eli": null,
    "title": "Baugesetz",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "710-000-entg",
-   "path": "710-000-entg",
+   "path": "7/710-000-entg",
    "id": null,
    "eli": null,
    "title": "Enteignungsgesetz",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "721-000-wbaug",
-   "path": "721-000-wbaug",
+   "path": "7/721-000-wbaug",
    "id": null,
    "eli": null,
    "title": "Wasserbaugesetz",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "725-000-strg",
-   "path": "725-000-strg",
+   "path": "7/725-000-strg",
    "id": null,
    "eli": null,
    "title": "Strassengesetz",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "725-300-eg-fwg",
-   "path": "725-300-eg-fwg",
+   "path": "7/725-300-eg-fwg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "726-100-egob",
-   "path": "726-100-egob",
+   "path": "7/726-100-egob",
    "id": "cGS 2022-37",
    "eli": null,
    "title": "Einführungsgesetz über das öffentliche Beschaffungswesen",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "730-000-energ",
-   "path": "730-000-energ",
+   "path": "7/730-000-energ",
    "id": null,
    "eli": null,
    "title": "Energiegesetz",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "740-300-gov",
-   "path": "740-300-gov",
+   "path": "7/740-300-gov",
    "id": "cGS, Beschluss vom 2016-04-24",
    "eli": null,
    "title": "Gesetz über den öffentlichen Verkehr",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "741-000-eg-svg",
-   "path": "741-000-eg-svg",
+   "path": "7/741-000-eg-svg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Strassenverkehrsgesetz",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "800-000-gesg",
-   "path": "800-000-gesg",
+   "path": "8/800-000-gesg",
    "id": null,
    "eli": null,
    "title": "Gesundheitsgesetz",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "801-300-altershilfegesetz-ahig",
-   "path": "801-300-altershilfegesetz-ahig",
+   "path": "8/801-300-altershilfegesetz-ahig",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentliche Altershilfe",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "810-000-ggz",
-   "path": "810-000-ggz",
+   "path": "8/810-000-ggz",
    "id": "cGS, Beschluss vom 2003-04-27",
    "eli": null,
    "title": "Gesetz über das Gesundheitszentrum Appenzell",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "814-000-eg-usg",
-   "path": "814-000-eg-usg",
+   "path": "8/814-000-eg-usg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "814-300-eg-gschg",
-   "path": "814-300-eg-gschg",
+   "path": "8/814-300-eg-gschg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "822-200-ruhetagsgesetz",
-   "path": "822-200-ruhetagsgesetz",
+   "path": "8/822-200-ruhetagsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlichen Ruhetage",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "831-200-gel",
-   "path": "831-200-gel",
+   "path": "8/831-200-gel",
    "id": "cGS, Beschluss vom 2008-04-27",
    "eli": null,
    "title": "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "836-000-fzg",
-   "path": "836-000-fzg",
+   "path": "8/836-000-fzg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Familienzulagen",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "837-000-avalg",
-   "path": "837-000-avalg",
+   "path": "8/837-000-avalg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "844-000-wsg",
-   "path": "844-000-wsg",
+   "path": "8/844-000-wsg",
    "id": "cGS, Beschluss vom 2009-04-26",
    "eli": null,
    "title": "Gesetz über die Unterstützung von Wohnbausanierungen",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "850-000-sozialhilfegesetz-shig",
-   "path": "850-000-sozialhilfegesetz-shig",
+   "path": "8/850-000-sozialhilfegesetz-shig",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentliche Sozialhilfe",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "900-000-wirtschaftsforderungsgesetz-wfg",
-   "path": "900-000-wirtschaftsforderungsgesetz-wfg",
+   "path": "9/900-000-wirtschaftsforderungsgesetz-wfg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung der Wirtschaft",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "910-000-lag",
-   "path": "910-000-lag",
+   "path": "9/910-000-lag",
    "id": null,
    "eli": null,
    "title": "Landwirtschaftsgesetz",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "911-000",
-   "path": "911-000",
+   "path": "9/911-000",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "913-000",
-   "path": "913-000",
+   "path": "9/913-000",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Flurgenossenschaften",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "916-500",
-   "path": "916-500",
+   "path": "9/916-500",
    "id": null,
    "eli": null,
    "title": "Alpgesetz",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "921-000-eg-wag",
-   "path": "921-000-eg-wag",
+   "path": "9/921-000-eg-wag",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Wald",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "922-000-jag",
-   "path": "922-000-jag",
+   "path": "9/922-000-jag",
    "id": null,
    "eli": null,
    "title": "Jagdgesetz",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "923-000-fischg",
-   "path": "923-000-fischg",
+   "path": "9/923-000-fischg",
    "id": null,
    "eli": null,
    "title": "Fischereigesetz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "930-000-hgpg",
-   "path": "930-000-hgpg",
+   "path": "9/930-000-hgpg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Handels- und Gewerbepolizei",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "935-100-tfg",
-   "path": "935-100-tfg",
+   "path": "9/935-100-tfg",
    "id": null,
    "eli": null,
    "title": "Tourismusförderungsgesetz",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "935-300-gastgewerbegesetz-gag",
-   "path": "935-300-gastgewerbegesetz-gag",
+   "path": "9/935-300-gastgewerbegesetz-gag",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "935-500-eg-bgs",
-   "path": "935-500-eg-bgs",
+   "path": "9/935-500-eg-bgs",
    "id": "cGS, Beschluss vom 2008-04-27",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Geldspiele",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "951-000-kbg",
-   "path": "951-000-kbg",
+   "path": "9/951-000-kbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Appenzeller Kantonalbank",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "963-100-feuerschutzgesetz-fsg",
-   "path": "963-100-feuerschutzgesetz-fsg",
+   "path": "9/963-100-feuerschutzgesetz-fsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Feuerschutz",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "141-010-vlg",
-   "path": "141-010-vlg",
+   "path": "1/141-010-vlg",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Landrecht und das Gemeindebürgerrecht",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "142-110-auslanderverordnung-ausv",
-   "path": "142-110-auslanderverordnung-ausv",
+   "path": "1/142-110-auslanderverordnung-ausv",
    "id": "cGS, Beschluss vom 2009-03-23",
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über Ausländerinnen und Ausländer",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "142-210-asylv",
-   "path": "142-210-asylv",
+   "path": "1/142-210-asylv",
    "id": "cGS, Beschluss vom 2009-03-23",
    "eli": null,
    "title": "Verordnung über das Asylwesen",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "142-510-integrationsverordnung-intv",
-   "path": "142-510-integrationsverordnung-intv",
+   "path": "1/142-510-integrationsverordnung-intv",
    "id": "cGS, Beschluss vom 2009-10-19",
    "eli": null,
    "title": "Verordnung zum Integrationsgesetz",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "160-010-vua",
-   "path": "160-010-vua",
+   "path": "1/160-010-vua",
    "id": "cGS, Beschluss vom 2017-10-23",
    "eli": null,
    "title": "Verordnung über die Urnenabstimmungen",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "160-020-vau",
-   "path": "160-020-vau",
+   "path": "1/160-020-vau",
    "id": "cGS 2021-2",
    "eli": null,
    "title": "Verordnung über ausserordentliche Urnenabstimmungen",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "160-110-viv",
-   "path": "160-110-viv",
+   "path": "1/160-110-viv",
    "id": "cGS, Beschluss vom 2017-10-23",
    "eli": null,
    "title": "Verordnung über das Initiativverfahren",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "160-410-vlgv",
-   "path": "160-410-vlgv",
+   "path": "1/160-410-vlgv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Landsgemeinde und die Gemeindeversammlungen",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "170-010-behv",
-   "path": "170-010-behv",
+   "path": "1/170-010-behv",
    "id": null,
    "eli": null,
    "title": "Behördenverordnung",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "171-210-grgr",
-   "path": "171-210-grgr",
+   "path": "1/171-210-grgr",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement des Grossen Rates",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "172-110-depv",
-   "path": "172-110-depv",
+   "path": "1/172-110-depv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Departemente",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "172-113-gr-stk",
-   "path": "172-113-gr-stk",
+   "path": "1/172-113-gr-stk",
    "id": "cGS 2021-46",
    "eli": null,
    "title": "Geschäftsreglement der Standeskommission",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "172-310-pev",
-   "path": "172-310-pev",
+   "path": "1/172-310-pev",
    "id": null,
    "eli": null,
    "title": "Personalverordnung",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "172-316-spesenreglement",
-   "path": "172-316-spesenreglement",
+   "path": "1/172-316-spesenreglement",
    "id": "cGS, Beschluss vom 2017-11-21",
    "eli": null,
    "title": "Reglement über Spesen und weitere Vergütungen",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "172-317",
-   "path": "172-317",
+   "path": "1/172-317",
    "id": "cGS, Beschluss vom 2017-11-21",
    "eli": null,
    "title": "Reglement über die Aus- und Weiterbildung",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "172-410",
-   "path": "172-410",
+   "path": "1/172-410",
    "id": "cGS, Beschluss vom 2013-06-24",
    "eli": null,
    "title": "Verordnung über die Kantonale Versicherungskasse",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "172-510-gebv",
-   "path": "172-510-gebv",
+   "path": "1/172-510-gebv",
    "id": "cGS 2019-16",
    "eli": null,
    "title": "Gebührenverordnung",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "172-910-regv",
-   "path": "172-910-regv",
+   "path": "1/172-910-regv",
    "id": "cGS, Beschluss vom 2008-06-16",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "173-001",
-   "path": "173-001",
+   "path": "1/173-001",
    "id": null,
    "eli": null,
    "title": "Reglement über die Gerichtsberichterstattung",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "173-510-vab",
-   "path": "173-510-vab",
+   "path": "1/173-510-vab",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Anstellung des Bezirksgerichtspräsidenten",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "173-810-ggv",
-   "path": "173-810-ggv",
+   "path": "1/173-810-ggv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren der Gerichte",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "175-210",
-   "path": "175-210",
+   "path": "1/175-210",
    "id": "cGS, Beschluss vom 2007-10-22",
    "eli": null,
    "title": "Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "175-610-fusv",
-   "path": "175-610-fusv",
+   "path": "1/175-610-fusv",
    "id": "cGS 2019-32",
    "eli": null,
    "title": "Fusionsverordnung",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "177-301",
-   "path": "177-301",
+   "path": "1/177-301",
    "id": null,
    "eli": null,
    "title": "Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "177-310",
-   "path": "177-310",
+   "path": "1/177-310",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren der Anwaltskammer",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "177-410-anwhv",
-   "path": "177-410-anwhv",
+   "path": "1/177-410-anwhv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Honorare der Anwälte",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "178-710",
-   "path": "178-710",
+   "path": "1/178-710",
    "id": null,
    "eli": null,
    "title": "Verordnung über die öffentliche Beurkundung",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "211-110-ziv",
-   "path": "211-110-ziv",
+   "path": "2/211-110-ziv",
    "id": null,
    "eli": null,
    "title": "Zivilstandsverordnung",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "211-430-vvp",
-   "path": "211-430-vvp",
+   "path": "2/211-430-vvp",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Viehverpfändung",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "211-450",
-   "path": "211-450",
+   "path": "2/211-450",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schätzung von Grundstücken",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "211-460-veu",
-   "path": "211-460-veu",
+   "path": "2/211-460-veu",
    "id": "cGS 2024-9",
    "eli": null,
    "title": "Verordnung über die elektronische Überwachung im Zivilrecht",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "211-620-vgb",
-   "path": "211-620-vgb",
+   "path": "2/211-620-vgb",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Grundbuch",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "211-640",
-   "path": "211-640",
+   "path": "2/211-640",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Alpregister im Grundbuch",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "211-914",
-   "path": "211-914",
+   "path": "2/211-914",
    "id": "cGS 2025-43",
    "eli": null,
    "title": "Gebührenreglement der BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "221-310-vlp",
-   "path": "221-310-vlp",
+   "path": "2/221-310-vlp",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "311-010-vob",
-   "path": "311-010-vob",
+   "path": "3/311-010-vob",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ordnungsbussen",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "312-410-voh",
-   "path": "312-410-voh",
+   "path": "3/312-410-voh",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Opferhilfe",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "411-010-schv",
-   "path": "411-010-schv",
+   "path": "4/411-010-schv",
    "id": null,
    "eli": null,
    "title": "Schulverordnung",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "411-510-vgd",
-   "path": "411-510-vgd",
+   "path": "4/411-510-vgd",
    "id": null,
    "eli": null,
    "title": "Verordnung über die gesundheitlichen Dienste in den Schulen",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "412-010-gymv",
-   "path": "412-010-gymv",
+   "path": "4/412-010-gymv",
    "id": null,
    "eli": null,
    "title": "Gymnasialverordnung",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "413-010-veg-bbg",
-   "path": "413-010-veg-bbg",
+   "path": "4/413-010-veg-bbg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "415-010-sportv",
-   "path": "415-010-sportv",
+   "path": "4/415-010-sportv",
    "id": null,
    "eli": null,
    "title": "Sportverordnung",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "416-010-ausbv",
-   "path": "416-010-ausbv",
+   "path": "4/416-010-ausbv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Ausbildungsbeiträge",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "417-410",
-   "path": "417-410",
+   "path": "4/417-410",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erwachsenenbildung",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "445-010-archv",
-   "path": "445-010-archv",
+   "path": "4/445-010-archv",
    "id": "cGS, Beschluss vom 2012-10-22",
    "eli": null,
    "title": "Archäologieverordnung",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "446-010",
-   "path": "446-010",
+   "path": "4/446-010",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Kulturgesetz",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "450-010-vnh",
-   "path": "450-010-vnh",
+   "path": "4/450-010-vnh",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Natur- und Heimatschutz",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "502-010-ev-wg",
-   "path": "502-010-ev-wg",
+   "path": "5/502-010-ev-wg",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "520-010-schutzplatzersatzverordnung-spev",
-   "path": "520-010-schutzplatzersatzverordnung-spev",
+   "path": "5/520-010-schutzplatzersatzverordnung-spev",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schutzplatzersatzbeiträge",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "520-020",
-   "path": "520-020",
+   "path": "5/520-020",
    "id": "cGS 2023-6",
    "eli": null,
    "title": "Verordnung über die Schutzdienstpflichtverlängerung",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "530-010",
-   "path": "530-010",
+   "path": "5/530-010",
    "id": null,
    "eli": null,
    "title": "Verordnung über die wirtschaftliche Landesversorgung",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "550-010-polv",
-   "path": "550-010-polv",
+   "path": "5/550-010-polv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Polizeigesetz",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "550-720",
-   "path": "550-720",
+   "path": "5/550-720",
    "id": "cGS, Beschluss vom 2012-10-22",
    "eli": null,
    "title": "Verordnung über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "560-110-huv",
-   "path": "560-110-huv",
+   "path": "5/560-110-huv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Hundegesetz",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "600-010",
-   "path": "600-010",
+   "path": "6/600-010",
    "id": "cGS, Beschluss vom 2014-10-20",
    "eli": null,
    "title": "Verordnung über das fakultative Finanzreferendum",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "613-010-fav",
-   "path": "613-010-fav",
+   "path": "6/613-010-fav",
    "id": null,
    "eli": null,
    "title": "Finanzausgleichsverordnung",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "614-010-vfg",
-   "path": "614-010-vfg",
+   "path": "6/614-010-vfg",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Finanzprüfung und die Geschäftsüberwachung",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "640-010-stv",
-   "path": "640-010-stv",
+   "path": "6/640-010-stv",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "658-010-v-dbg",
-   "path": "658-010-v-dbg",
+   "path": "6/658-010-v-dbg",
    "id": "cGS, Beschluss vom 2014-03-31",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die direkte Bundessteuer",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "660-010-ev-wpeg",
-   "path": "660-010-ev-wpeg",
+   "path": "6/660-010-ev-wpeg",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "685-010-vnu",
-   "path": "685-010-vnu",
+   "path": "6/685-010-vnu",
    "id": "cGS ---",
    "eli": null,
    "title": "Verordnung über die Nutzung des Untergrundes",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "700-010-bauv",
-   "path": "700-010-bauv",
+   "path": "7/700-010-bauv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Baugesetz",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "702-010-ev-zwg",
-   "path": "702-010-ev-zwg",
+   "path": "7/702-010-ev-zwg",
    "id": "cGS, Beschluss vom 2016-06-20",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über Zweitwohnungen",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "721-010-wbauv",
-   "path": "721-010-wbauv",
+   "path": "7/721-010-wbauv",
    "id": null,
    "eli": null,
    "title": "Wasserbauverordnung",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "725-010-strv",
-   "path": "725-010-strv",
+   "path": "7/725-010-strv",
    "id": null,
    "eli": null,
    "title": "Strassenverordnung",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "725-020",
-   "path": "725-020",
+   "path": "7/725-020",
    "id": "cGS, Beschluss vom 2006-06-26",
    "eli": null,
    "title": "Verordnung über Beiträge an die Sanierung bestehender Bahnübergänge",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "725-310-veg-fwg",
-   "path": "725-310-veg-fwg",
+   "path": "7/725-310-veg-fwg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "726-110-vegob",
-   "path": "726-110-vegob",
+   "path": "7/726-110-vegob",
    "id": "cGS 2022-38",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz über das öffentliche Beschaffungswesen",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "730-010-enerv",
-   "path": "730-010-enerv",
+   "path": "7/730-010-enerv",
    "id": null,
    "eli": null,
    "title": "Energieverordnung",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "741-010-veg-svg",
-   "path": "741-010-veg-svg",
+   "path": "7/741-010-veg-svg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "746-010-ev-rlg",
-   "path": "746-010-ev-rlg",
+   "path": "7/746-010-ev-rlg",
    "id": "cGS, Beschluss vom 2010-12-06",
    "eli": null,
    "title": "Einführungsverordnung zum eidgenössischen Rohrleitungsgesetz",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "748-010",
-   "path": "748-010",
+   "path": "7/748-010",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über die Luftfahrt",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "800-010-v-gesg",
-   "path": "800-010-v-gesg",
+   "path": "8/800-010-v-gesg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesundheitsgesetz",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "810-010-vgz",
-   "path": "810-010-vgz",
+   "path": "8/810-010-vgz",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Gesundheitszentrum Appenzell",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "810-014",
-   "path": "810-014",
+   "path": "8/810-014",
    "id": "cGS 2020-59",
    "eli": null,
    "title": "Arbeitszeitreglement",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "814-010-veg-usg",
-   "path": "814-010-veg-usg",
+   "path": "8/814-010-veg-usg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "814-310-veg-gschg",
-   "path": "814-310-veg-gschg",
+   "path": "8/814-310-veg-gschg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "814-710",
-   "path": "814-710",
+   "path": "8/814-710",
    "id": "cGS 2022-36",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "817-010-ev-lmg",
-   "path": "817-010-ev-lmg",
+   "path": "8/817-010-ev-lmg",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Lebensmittelgesetz",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "818-210",
-   "path": "818-210",
+   "path": "8/818-210",
    "id": "cGS 2026-18",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über Tabakprodukte und elektronische Zigaretten",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "818-410",
-   "path": "818-410",
+   "path": "8/818-410",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Bestattungswesen",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "822-010",
-   "path": "822-010",
+   "path": "8/822-010",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Arbeitsgesetz",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "822-020",
-   "path": "822-020",
+   "path": "8/822-020",
    "id": "cGS, Beschluss vom 2015-06-22",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Heimarbeit",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "822-210",
-   "path": "822-210",
+   "path": "8/822-210",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "823-210",
-   "path": "823-210",
+   "path": "8/823-210",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Errichtung von Einigungsstellen",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "831-010",
-   "path": "831-010",
+   "path": "8/831-010",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "831-020",
-   "path": "831-020",
+   "path": "8/831-020",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Invalidenversicherung",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "832-010-vkvg",
-   "path": "832-010-vkvg",
+   "path": "8/832-010-vkvg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Krankenversicherung",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "836-010-fzv",
-   "path": "836-010-fzv",
+   "path": "8/836-010-fzv",
    "id": "cGS, Beschluss vom 2008-10-20",
    "eli": null,
    "title": "Verordnung über die Familienzulagen",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "844-010-wsv",
-   "path": "844-010-wsv",
+   "path": "8/844-010-wsv",
    "id": "cGS, Beschluss vom 2009-06-15",
    "eli": null,
    "title": "Verordnung über die Unterstützung von Wohnbausanierungen",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "845-010",
-   "path": "845-010",
+   "path": "8/845-010",
    "id": null,
    "eli": null,
    "title": "Verordnung über Wohnbau- und Eigentumsförderung",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "850-010-shiv",
-   "path": "850-010-shiv",
+   "path": "8/850-010-shiv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die öffentliche Sozialhilfe",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "850-350-ibv",
-   "path": "850-350-ibv",
+   "path": "8/850-350-ibv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "900-010-wirtschaftsforderungsverordnung-wifov",
-   "path": "900-010-wirtschaftsforderungsverordnung-wifov",
+   "path": "9/900-010-wirtschaftsforderungsverordnung-wifov",
    "id": "cGS, Beschluss vom 2016-10-24",
    "eli": null,
    "title": "Verordnung über die Förderung der Wirtschaft",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "900-020-nrp-verordnung",
-   "path": "900-020-nrp-verordnung",
+   "path": "9/900-020-nrp-verordnung",
    "id": "cGS, Beschluss vom 2016-10-24",
    "eli": null,
    "title": "Verordnung über Regionalpolitik",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "910-210",
-   "path": "910-210",
+   "path": "9/910-210",
    "id": null,
    "eli": null,
    "title": "Verordnung über Qualität und Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "913-010-vsv",
-   "path": "913-010-vsv",
+   "path": "9/913-010-vsv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "913-020-beitragsverordnung-unterhalt-bvu",
-   "path": "913-020-beitragsverordnung-unterhalt-bvu",
+   "path": "9/913-020-beitragsverordnung-unterhalt-bvu",
    "id": null,
    "eli": null,
    "title": "Verordnung über Beiträge an den Unterhalt von Strassen und Seilbahnen",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "916-130",
-   "path": "916-130",
+   "path": "9/916-130",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bekämpfung gefährlicher Pflanzenkrankheiten",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "916-310",
-   "path": "916-310",
+   "path": "9/916-310",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Viehzucht, den Viehabsatz und die Unterstützung von Viehversicherungen",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "916-350-qmv",
-   "path": "916-350-qmv",
+   "path": "9/916-350-qmv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Qualitätssicherung, die Qualitätskontrolle und die Unterstützung des Absatzes von Milch und Milchprodukten",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "916-420-tgv",
-   "path": "916-420-tgv",
+   "path": "9/916-420-tgv",
    "id": "cGS 2025-5",
    "eli": null,
    "title": "Tiergesundheitsverordnung",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "916-510-alpverordnung",
-   "path": "916-510-alpverordnung",
+   "path": "9/916-510-alpverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Alpgesetz",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "916-520-alpbuchlein",
-   "path": "916-520-alpbuchlein",
+   "path": "9/916-520-alpbuchlein",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gemeinen Alpen",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "916-610-weinv",
-   "path": "916-610-weinv",
+   "path": "9/916-610-weinv",
    "id": "cGS 2022-29",
    "eli": null,
    "title": "Weinverordnung",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "921-010-vegwag",
-   "path": "921-010-vegwag",
+   "path": "9/921-010-vegwag",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Wald",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "922-010-jav",
-   "path": "922-010-jav",
+   "path": "9/922-010-jav",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Jagdgesetz",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "922-012-wrv",
-   "path": "922-012-wrv",
+   "path": "9/922-012-wrv",
    "id": "cGS 2025-9",
    "eli": null,
    "title": "Wildruheverordnung",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "923-010-fischv",
-   "path": "923-010-fischv",
+   "path": "9/923-010-fischv",
    "id": null,
    "eli": null,
    "title": "Fischereiverordnung",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "930-010-hgpv",
-   "path": "930-010-hgpv",
+   "path": "9/930-010-hgpv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Handels- und Gewerbepolizei",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "935-110-tfv",
-   "path": "935-110-tfv",
+   "path": "9/935-110-tfv",
    "id": null,
    "eli": null,
    "title": "Tourismusförderungsverordnung",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "935-210",
-   "path": "935-210",
+   "path": "9/935-210",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Bergführerwesen",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "935-310-gastgewerbeverordnung-gav",
-   "path": "935-310-gastgewerbeverordnung-gav",
+   "path": "9/935-310-gastgewerbeverordnung-gav",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "935-610",
-   "path": "935-610",
+   "path": "9/935-610",
    "id": null,
    "eli": null,
    "title": "Campingverordnung",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "941-210",
-   "path": "941-210",
+   "path": "9/941-210",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Eichwesen",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "941-410-ev-sprstg",
-   "path": "941-410-ev-sprstg",
+   "path": "9/941-410-ev-sprstg",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "942-010",
-   "path": "942-010",
+   "path": "9/942-010",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bekanntgabe von Preisen",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "944-010-ev-kkg",
-   "path": "944-010-ev-kkg",
+   "path": "9/944-010-ev-kkg",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über den Konsumkredit",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "963-110-feuerschutzverordnung-fsv",
-   "path": "963-110-feuerschutzverordnung-fsv",
+   "path": "9/963-110-feuerschutzverordnung-fsv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über den Feuerschutz",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "132-100",
-   "path": "132-100",
+   "path": "1/132-100",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Landesteile",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "141-000",
-   "path": "141-000",
+   "path": "1/141-000",
    "id": null,
    "eli": null,
    "title": "Landsgemeindebeschluss über die Erteilung des Bürgerrechtes",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "142-001",
-   "path": "142-001",
+   "path": "1/142-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Niederlassung und Aufenthalt der Schweizerbürger",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "142-211",
-   "path": "142-211",
+   "path": "1/142-211",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Betreuung schutzsuchender Ausländer in ausserordentlichen Lagen",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "144-010",
-   "path": "144-010",
+   "path": "1/144-010",
    "id": "cGS, Beschluss vom 2009-03-20",
    "eli": null,
    "title": "Vereinbarung zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "144-011",
-   "path": "144-011",
+   "path": "1/144-011",
    "id": "cGS, Beschluss vom 2009-02-18",
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Vereinbarung zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "160-011",
-   "path": "160-011",
+   "path": "1/160-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Beitragsleistung an die Kosten der Bezirke für die eidgenössischen Abstimmungen",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "160-411",
-   "path": "160-411",
+   "path": "1/160-411",
    "id": "cGS, Beschluss vom 2006-08-14",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Sicherung des ungestörten Ablaufs der Landsgemeinde",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "170-011",
-   "path": "170-011",
+   "path": "1/170-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "172-111-stkb-dep",
-   "path": "172-111-stkb-dep",
+   "path": "1/172-111-stkb-dep",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "172-114",
-   "path": "172-114",
+   "path": "1/172-114",
    "id": "cGS 2025 - 15",
    "eli": null,
    "title": "Register der Unterschriftsberechtigungen",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "172-121-stkb-aad",
-   "path": "172-121-stkb-aad",
+   "path": "1/172-121-stkb-aad",
    "id": "cGS 2025-37",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Aufbewahrung und Archivierung von Daten",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "172-311-stkb-pev",
-   "path": "172-311-stkb-pev",
+   "path": "1/172-311-stkb-pev",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Personalverordnung",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "172-313",
-   "path": "172-313",
+   "path": "1/172-313",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Kündigungsfrist für Lehrkräfte am Gymnasium",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "172-315",
-   "path": "172-315",
+   "path": "1/172-315",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Informatiknutzung",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "172-401-gruppenversicherung",
-   "path": "172-401-gruppenversicherung",
+   "path": "1/172-401-gruppenversicherung",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Versicherung der Angestellten",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "172-411",
-   "path": "172-411",
+   "path": "1/172-411",
    "id": "cGS, Beschluss vom 2013-09-03",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Kantonale Versicherungskasse",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "172-412",
-   "path": "172-412",
+   "path": "1/172-412",
    "id": "cGS, Beschluss vom 2014-11-11",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Wahlen der Arbeitgebervertreter in die Verwaltungskommission der Kantonalen Versicherungskasse",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "172-512",
-   "path": "172-512",
+   "path": "1/172-512",
    "id": "cGS, Beschluss vom 2013-09-03",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Entschädigung von Beiständen",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "172-513-gebt",
-   "path": "172-513-gebt",
+   "path": "1/172-513-gebt",
    "id": "cGS 2019-23",
    "eli": null,
    "title": "Gebührentarif",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "173-700",
-   "path": "173-700",
+   "path": "1/173-700",
    "id": "cGS, Beschluss vom 1969-03-27",
    "eli": null,
    "title": "Konkordat über die Schiedsgerichtsbarkeit",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "173-710",
-   "path": "173-710",
+   "path": "1/173-710",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend den Beitritt zum Konkordat über die Schiedsgerichtsbarkeit",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "177-101",
-   "path": "177-101",
+   "path": "1/177-101",
    "id": "cGS, Beschluss vom 2003-06-11",
    "eli": null,
    "title": "Geschäftsordnung der Anwaltskammer",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "180-101",
-   "path": "180-101",
+   "path": "1/180-101",
    "id": "cGS, Beschluss vom 1967-11-20",
    "eli": null,
    "title": "Konkordat über die Pastoration und Besteuerung von in Appenzell A.Rh. wohnhaften Katholiken",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "180-201",
-   "path": "180-201",
+   "path": "1/180-201",
    "id": "cGS, Beschluss vom 2012-11-20",
    "eli": null,
    "title": "Konkordat zwischen dem Kanton Appenzell I.Rh. und dem Katholischen Konfessionsteil des Kantons St.Gallen über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen katholischer Pfarreien im Kanton St.Gallen",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "180-301",
-   "path": "180-301",
+   "path": "1/180-301",
    "id": "cGS, Beschluss vom 2016-11-21",
    "eli": null,
    "title": "Vertrag über das Verhältnis von Innerrhoder Evangelisch-Reformierten zur Evangelisch-reformierten Landeskirche beider Appenzell und zu Ausserrhoder Kirchgemeinden",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "180-302",
-   "path": "180-302",
+   "path": "1/180-302",
    "id": "cGS, Beschluss vom 2016-12-05",
    "eli": null,
    "title": "Vertrag über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen der Evangelischen Kirchgemeinde Altstätten",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "211-010",
-   "path": "211-010",
+   "path": "2/211-010",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Beschränkung der Taxen für den Einkauf in Korporationen",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "211-210-apv",
-   "path": "211-210-apv",
+   "path": "2/211-210-apv",
    "id": null,
    "eli": null,
    "title": "Adoptions- und Pflegekinderverordnung",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "211-410",
-   "path": "211-410",
+   "path": "2/211-410",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "211-451",
-   "path": "211-451",
+   "path": "2/211-451",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Schätzung von Grundstücken",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "211-601",
-   "path": "211-601",
+   "path": "2/211-601",
    "id": "cGS, Beschluss vom 2011-06-21",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Gebühren für Geodaten und Geodienste",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "211-621-stkb-grundbuchdaten",
-   "path": "211-621-stkb-grundbuchdaten",
+   "path": "2/211-621-stkb-grundbuchdaten",
    "id": "cGS 2021-47",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Zugriff auf Grundbuchdaten",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "211-701-stkb-stiftungsaufsicht",
-   "path": "211-701-stkb-stiftungsaufsicht",
+   "path": "2/211-701-stkb-stiftungsaufsicht",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Stiftungsaufsicht",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "211-910-ivbsa",
-   "path": "211-910-ivbsa",
+   "path": "2/211-910-ivbsa",
    "id": "cGS, Beschluss vom 2005-09-26",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "211-911",
-   "path": "211-911",
+   "path": "2/211-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA)",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "211-920",
-   "path": "211-920",
+   "path": "2/211-920",
    "id": "cGS, Beschluss vom 1940-11-09",
    "eli": null,
    "title": "Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "221-210",
-   "path": "221-210",
+   "path": "2/221-210",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über kantonale Zusatzbestimmungen betreffend Viehwährschaft",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "270-000-eg-zpo",
-   "path": "270-000-eg-zpo",
+   "path": "2/270-000-eg-zpo",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Zivilprozessordnung",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "312-000-eg-stpo",
-   "path": "312-000-eg-stpo",
+   "path": "3/312-000-eg-stpo",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Strafprozessordnung",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "314-000-eg-jstpo",
-   "path": "314-000-eg-jstpo",
+   "path": "3/314-000-eg-jstpo",
    "id": "cGS, Beschluss vom 2010-04-25",
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "322-001",
-   "path": "322-001",
+   "path": "3/322-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Zuständigkeit im militärischen Disziplinarstrafrecht",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "330-001",
-   "path": "330-001",
+   "path": "3/330-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über das Strafregister und die Strafkontrolle",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "340-001",
-   "path": "340-001",
+   "path": "3/340-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über das Kantonsgefängnis",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "340-002",
-   "path": "340-002",
+   "path": "3/340-002",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den tageweisen Strafvollzug und die Halbgefangenschaft",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "340-003",
-   "path": "340-003",
+   "path": "3/340-003",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die gemeinnützige Arbeit im Strafvollzug",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "340-910",
-   "path": "340-910",
+   "path": "3/340-910",
    "id": null,
    "eli": null,
    "title": "Konkordat über die Kosten des Strafvollzugs",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "340-911",
-   "path": "340-911",
+   "path": "3/340-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zum Konkordat über die Kosten des Strafvollzugs",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "340-920",
-   "path": "340-920",
+   "path": "3/340-920",
    "id": "cGS, Beschluss vom 2004-10-29",
    "eli": null,
    "title": "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "340-921",
-   "path": "340-921",
+   "path": "3/340-921",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "410-610",
-   "path": "410-610",
+   "path": "4/410-610",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Leistung von Beiträgen an die familienexterne Kinderbetreuung",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "410-611",
-   "path": "410-611",
+   "path": "4/410-611",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Leistung von Beiträgen an die familienexterne Kinderbetreuung",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "411-011-stkb-schg",
-   "path": "411-011-stkb-schg",
+   "path": "4/411-011-stkb-schg",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zum Schulgesetz",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "411-012-lskb-schg",
-   "path": "411-012-lskb-schg",
+   "path": "4/411-012-lskb-schg",
    "id": null,
    "eli": null,
    "title": "Landesschulkommissionsbeschluss zum Schulgesetz",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "411-015-stkb-schulerganzende-betreuung",
-   "path": "411-015-stkb-schulerganzende-betreuung",
+   "path": "4/411-015-stkb-schulerganzende-betreuung",
    "id": "cGS 2022-21",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die schulergänzende Betreuung",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "411-511",
-   "path": "411-511",
+   "path": "4/411-511",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "411-910",
-   "path": "411-910",
+   "path": "4/411-910",
    "id": "cGS, Beschluss vom 1970-10-29",
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "411-911",
-   "path": "411-911",
+   "path": "4/411-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "412-011",
-   "path": "412-011",
+   "path": "4/412-011",
    "id": "cGS, Beschluss vom 2016-04-12",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Gymnasialverordnung",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "412-012",
-   "path": "412-012",
+   "path": "4/412-012",
    "id": null,
    "eli": null,
    "title": "Landesschulkommissionsbeschluss zur Gymnasialverordnung",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "412-901-regionales-schulabkommen",
-   "path": "412-901-regionales-schulabkommen",
+   "path": "4/412-901-regionales-schulabkommen",
    "id": "cGS, Beschluss vom 2001-03-01",
    "eli": null,
    "title": "Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "412-910",
-   "path": "412-910",
+   "path": "4/412-910",
    "id": "cGS ---",
    "eli": null,
    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "412-911-hbv",
-   "path": "412-911-hbv",
+   "path": "4/412-911-hbv",
    "id": "cGS ---",
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "413-011",
-   "path": "413-011",
+   "path": "4/413-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss betreffend Brückenangebote",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "413-012",
-   "path": "413-012",
+   "path": "4/413-012",
    "id": "cGS 2022-2",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für die Appenzeller Lehre",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "413-910-fsv",
-   "path": "413-910-fsv",
+   "path": "4/413-910-fsv",
    "id": "cGS, Beschluss vom 1998-08-27",
    "eli": null,
    "title": "Interkantonale Fachschulvereinbarung",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "413-911",
-   "path": "413-911",
+   "path": "4/413-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "413-920-hfsv",
-   "path": "413-920-hfsv",
+   "path": "4/413-920-hfsv",
    "id": "cGS, Beschluss vom 2012-03-22",
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "413-921-hfsv",
-   "path": "413-921-hfsv",
+   "path": "4/413-921-hfsv",
    "id": "cGS, Beschluss vom 2014-03-31",
    "eli": null,
    "title": "Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "414-910",
-   "path": "414-910",
+   "path": "4/414-910",
    "id": "cGS, Beschluss vom 2003-06-12",
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung (FHV) ab 2005",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "414-911",
-   "path": "414-911",
+   "path": "4/414-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV)",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "414-920",
-   "path": "414-920",
+   "path": "4/414-920",
    "id": "cGS, Beschluss vom 1999-03-16",
    "eli": null,
    "title": "Vereinbarung über die Interkantonale Fachhochschule St.Gallen",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "414-921",
-   "path": "414-921",
+   "path": "4/414-921",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "414-930-interkantonale-universitatsvereinbarung-iuv",
-   "path": "414-930-interkantonale-universitatsvereinbarung-iuv",
+   "path": "4/414-930-interkantonale-universitatsvereinbarung-iuv",
    "id": "cGS, Beschluss vom 1997-02-20",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "414-931",
-   "path": "414-931",
+   "path": "4/414-931",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "414-940-hochschulkonkordat",
-   "path": "414-940-hochschulkonkordat",
+   "path": "4/414-940-hochschulkonkordat",
    "id": "cGS, Beschluss vom 2013-06-20",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "414-941",
-   "path": "414-941",
+   "path": "4/414-941",
    "id": "cGS, Beschluss vom 2015-06-22",
    "eli": null,
    "title": "Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "414-960",
-   "path": "414-960",
+   "path": "4/414-960",
    "id": "cGS 2019-50",
    "eli": null,
    "title": "Vereinbarung über die Ost - Ostschweizer Fachhochschule",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "414-961",
-   "path": "414-961",
+   "path": "4/414-961",
    "id": "cGS 2019-51",
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Ost - Ostschweizer Fachhochschule",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "415-011-stkb-sportv",
-   "path": "415-011-stkb-sportv",
+   "path": "4/415-011-stkb-sportv",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Sportverordnung",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "416-011-stkb-ausbg",
-   "path": "416-011-stkb-ausbg",
+   "path": "4/416-011-stkb-ausbg",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Ausbildungsbeiträge",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "416-910-berufsfachschulvereinbarung-bfsv",
-   "path": "416-910-berufsfachschulvereinbarung-bfsv",
+   "path": "4/416-910-berufsfachschulvereinbarung-bfsv",
    "id": "cGS, Beschluss vom 2006-06-22",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "416-911-bfsv",
-   "path": "416-911-bfsv",
+   "path": "4/416-911-bfsv",
    "id": "cGS, Beschluss vom 2006-11-20",
    "eli": null,
    "title": "Grossratsbeschluss betreffend Genehmigung der Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "418-910",
-   "path": "418-910",
+   "path": "4/418-910",
    "id": "cGS, Beschluss vom 2005-06-16",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "418-911",
-   "path": "418-911",
+   "path": "4/418-911",
    "id": "cGS, Beschluss vom 2005-11-21",
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "419-211",
-   "path": "419-211",
+   "path": "4/419-211",
    "id": "cGS, Beschluss vom 2011-04-12",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Förderung von Freizeitangeboten für Kinder und Jugendliche",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "433-001",
-   "path": "433-001",
+   "path": "4/433-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Ablieferung von Publikationen an die Kantonsbibliothek",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "442-001-stkb-pro-i-rh",
-   "path": "442-001-stkb-pro-i-rh",
+   "path": "4/442-001-stkb-pro-i-rh",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Verwaltung der Stiftung Pro Innerrhoden",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "442-101",
-   "path": "442-101",
+   "path": "4/442-101",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Verwaltung der Innerrhoder Kunststiftung",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "446-001",
-   "path": "446-001",
+   "path": "4/446-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Herausgabe einer Reihe «Innerrhoder Schriften»",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "446-002",
-   "path": "446-002",
+   "path": "4/446-002",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für kulturelle Zwecke",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "446-900",
-   "path": "446-900",
+   "path": "4/446-900",
    "id": "cGS, Beschluss vom 2011-05-01",
    "eli": null,
    "title": "Landsgemeindebeschluss betreffend Beitritt des Kantons Appenzell I.Rh. zur Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "446-910",
-   "path": "446-910",
+   "path": "4/446-910",
    "id": "cGS, Beschluss vom 2009-11-24",
    "eli": null,
    "title": "Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "450-011-stkb-denkmalpflege",
-   "path": "450-011-stkb-denkmalpflege",
+   "path": "4/450-011-stkb-denkmalpflege",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Denkmalpflege",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "450-012",
-   "path": "450-012",
+   "path": "4/450-012",
    "id": "cGS, Beschluss vom 2006-08-14",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "450-013",
-   "path": "450-013",
+   "path": "4/450-013",
    "id": "cGS, Beschluss vom 2014-01-28",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für Naturschutz",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "450-014",
-   "path": "450-014",
+   "path": "4/450-014",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Naturschutzbeiträge",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "454-001",
-   "path": "454-001",
+   "path": "4/454-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Moorlandschaften Schwägalp und Fähnerenspitz",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "501-001",
-   "path": "501-001",
+   "path": "5/501-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Organisation in ausserordentlichen Lagen",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "550-011",
-   "path": "550-011",
+   "path": "5/550-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "550-710",
-   "path": "550-710",
+   "path": "5/550-710",
    "id": "cGS, Beschluss vom 2007-11-15",
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "550-711",
-   "path": "550-711",
+   "path": "5/550-711",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "550-910",
-   "path": "550-910",
+   "path": "5/550-910",
    "id": "cGS, Beschluss vom 1976-01-21",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "550-911",
-   "path": "550-911",
+   "path": "5/550-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "550-912-ikapol",
-   "path": "550-912-ikapol",
+   "path": "5/550-912-ikapol",
    "id": "cGS 2022-6",
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "600-000",
-   "path": "600-000",
+   "path": "6/600-000",
    "id": "cGS, Beschluss vom 1996-04-28",
    "eli": null,
    "title": "Landsgemeindebeschluss betreffend den Übergang des Vermögens des Inneren Landes und des Äusseren Landes",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "611-001",
-   "path": "611-001",
+   "path": "6/611-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Rechnungslegung",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "613-910-rahmenvereinbarung-irv",
-   "path": "613-910-rahmenvereinbarung-irv",
+   "path": "6/613-910-rahmenvereinbarung-irv",
    "id": "cGS, Beschluss vom 2005-06-24",
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "613-911-rahmenvereinbarung-irv",
-   "path": "613-911-rahmenvereinbarung-irv",
+   "path": "6/613-911-rahmenvereinbarung-irv",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "640-011-stkb-steuern",
-   "path": "640-011-stkb-steuern",
+   "path": "6/640-011-stkb-steuern",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "640-012-stkb-staf",
-   "path": "640-012-stkb-staf",
+   "path": "6/640-012-stkb-staf",
    "id": "cGS, Beschluss vom 2015-12-01",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Steuerreform und AHV-Finanzierung",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "640-013-stkb-leibrenten",
-   "path": "640-013-stkb-leibrenten",
+   "path": "6/640-013-stkb-leibrenten",
    "id": "cGS 2025-1",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Besteuerung von Leibrenten und ähnlichen Vorsorgeformen vom 17. Juni 2022",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "640-014-stkb-telearbeit",
-   "path": "640-014-stkb-telearbeit",
+   "path": "6/640-014-stkb-telearbeit",
    "id": "cGS 2025-42",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Besteuerung der Telearbeit im internationalen Verhältnis",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "648-910",
-   "path": "648-910",
+   "path": "6/648-910",
    "id": "cGS, Beschluss vom 1946-05-29",
    "eli": null,
    "title": "Grossratsbeschluss über eine Gegenrechtserklärung an den Kanton Bern betreffend die Befreiung von der Erbschafts- und Vermächtnissteuer",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "648-921",
-   "path": "648-921",
+   "path": "6/648-921",
    "id": "cGS, Beschluss vom 1969-01-28",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen der Standeskommission des Kantons Appenzell I.Rh. und dem Regierungsrat des Kantons Appenzell A.Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, religiöse oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "648-922",
-   "path": "648-922",
+   "path": "6/648-922",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Zürich und Appenzell I.Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "648-923",
-   "path": "648-923",
+   "path": "6/648-923",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und Aargau über die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "648-924",
-   "path": "648-924",
+   "path": "6/648-924",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und St. Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "648-925",
-   "path": "648-925",
+   "path": "6/648-925",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und Uri über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "648-926",
-   "path": "648-926",
+   "path": "6/648-926",
    "id": "cGS, Beschluss vom 2007-04-17",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Basel-Stadt und Appenzell I.Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "648-927",
-   "path": "648-927",
+   "path": "6/648-927",
    "id": "cGS, Beschluss vom 2008-05-26",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Basel-Landschaft und Appenzell I.Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "656-010",
-   "path": "656-010",
+   "path": "6/656-010",
    "id": "cGS, Beschluss vom 2017-12-04",
    "eli": null,
    "title": "Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2026",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "658-002",
-   "path": "658-002",
+   "path": "6/658-002",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zum Bundesgesetz über die Verrechnungssteuer",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "671-910",
-   "path": "671-910",
+   "path": "6/671-910",
    "id": "cGS, Beschluss vom 1948-12-10",
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "671-911",
-   "path": "671-911",
+   "path": "6/671-911",
    "id": "cGS, Beschluss vom 1949-04-09",
    "eli": null,
    "title": "Standeskommissionsbeschluss betreffend Beitritt des Kantons Appenzell I. Rh. zum Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "672-001",
-   "path": "672-001",
+   "path": "6/672-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die pauschale Steueranrechnung",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "690-910",
-   "path": "690-910",
+   "path": "6/690-910",
    "id": "cGS, Beschluss vom 1973-11-22",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "690-911",
-   "path": "690-911",
+   "path": "6/690-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "700-011",
-   "path": "700-011",
+   "path": "7/700-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "700-012",
-   "path": "700-012",
+   "path": "7/700-012",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Schatzung von Pistenschäden",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "700-014-stkb-abstellplatze",
-   "path": "700-014-stkb-abstellplatze",
+   "path": "7/700-014-stkb-abstellplatze",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Festlegung der Anzahl Abstellplätze für Motorfahrzeuge bei Bauten mit besonderem Publikumsandrang",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "700-015",
-   "path": "700-015",
+   "path": "7/700-015",
    "id": "cGS, Beschluss vom 2014-07-01",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Baubewilligungspflicht von Solaranlagen",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "700-016",
-   "path": "700-016",
+   "path": "7/700-016",
    "id": "cGS ---",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Marktwert- und Bodenmehrwertschätzung",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "700-910-ivhb",
-   "path": "700-910-ivhb",
+   "path": "7/700-910-ivhb",
    "id": "cGS, Beschluss vom 2005-09-22",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "700-911-ivhb",
-   "path": "700-911-ivhb",
+   "path": "7/700-911-ivhb",
    "id": "cGS, Beschluss vom 2015-11-30",
    "eli": null,
    "title": "Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "721-301",
-   "path": "721-301",
+   "path": "7/721-301",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für die Unterstützung der Wasserversorgungen",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "726-910",
-   "path": "726-910",
+   "path": "7/726-910",
    "id": "cGS, Beschluss vom 2001-03-15",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "726-911",
-   "path": "726-911",
+   "path": "7/726-911",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "726-920-ivob",
-   "path": "726-920-ivob",
+   "path": "7/726-920-ivob",
    "id": "cGS 2021-23",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "726-921",
-   "path": "726-921",
+   "path": "7/726-921",
    "id": "cGS 2021-22",
    "eli": null,
    "title": "Grossratsbeschluss zum Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "730-011-stkb-enerv",
-   "path": "730-011-stkb-enerv",
+   "path": "7/730-011-stkb-enerv",
    "id": "cGS 2020-4",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Energieverordnung",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "731-910",
-   "path": "731-910",
+   "path": "7/731-910",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den St. Gallisch-Appenzellischen Kraftwerken AG, St. Gallen im Nachstehenden «SAK» genannt und dem Kanton Appenzell I. Rh. im Nachstehenden «Kanton» genannt betreffend Beitritt des Kantons Appenzell I. Rh. zu den SAK",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "740-301-stkb-bkov",
-   "path": "740-301-stkb-bkov",
+   "path": "7/740-301-stkb-bkov",
    "id": "cGS 2021-30",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Bezirkskosten für den öffentlichen Verkehr",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "741-011",
-   "path": "741-011",
+   "path": "7/741-011",
    "id": "cGS 2019-54",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "741-012-stkb-parkgebuhren",
-   "path": "741-012-stkb-parkgebuhren",
+   "path": "7/741-012-stkb-parkgebuhren",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "741-013-stkb-uberschuss-strassenrechnung",
-   "path": "741-013-stkb-uberschuss-strassenrechnung",
+   "path": "7/741-013-stkb-uberschuss-strassenrechnung",
    "id": "cGS 2019-53",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Verwendung des Überschusses aus der Strassenrechnung",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "741-014",
-   "path": "741-014",
+   "path": "7/741-014",
    "id": "cGS 2026-1",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Schiffsführerausweise",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "800-011-stkb-pflegefinanzierung",
-   "path": "800-011-stkb-pflegefinanzierung",
+   "path": "8/800-011-stkb-pflegefinanzierung",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Pflegefinanzierung",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "801-301",
-   "path": "801-301",
+   "path": "8/801-301",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für das Alter",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "801-302",
-   "path": "801-302",
+   "path": "8/801-302",
    "id": "cGS, Beschluss vom 2014-12-16",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für Alterseinrichtungen im Feuerschaukreis",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "810-012-stkb-entschadigung-ggz",
-   "path": "810-012-stkb-entschadigung-ggz",
+   "path": "8/810-012-stkb-entschadigung-ggz",
    "id": "cGS, Beschluss vom 2018-12-18",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Entschädigung der Organe des Gesundheitszentrums Appenzell",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "810-013",
-   "path": "810-013",
+   "path": "8/810-013",
    "id": null,
    "eli": null,
    "title": "Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "810-251-stkb-gesundheitsversorgung",
-   "path": "810-251-stkb-gesundheitsversorgung",
+   "path": "8/810-251-stkb-gesundheitsversorgung",
    "id": "cGS, Beschluss vom 2007-04-17",
    "eli": null,
    "title": "Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "811-001",
-   "path": "811-001",
+   "path": "8/811-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die medizinischen Berufe",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "811-002-stkb-andere-gesundheitsberufe",
-   "path": "811-002-stkb-andere-gesundheitsberufe",
+   "path": "8/811-002-stkb-andere-gesundheitsberufe",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "811-004-stkb-fopf",
-   "path": "811-004-stkb-fopf",
+   "path": "8/811-004-stkb-fopf",
    "id": "cGS 2024-25",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Förderung der Pflegeausbildung",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "811-911",
-   "path": "811-911",
+   "path": "8/811-911",
    "id": "cGS, Beschluss vom 2016-10-24",
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Weiterbildungsfinanzierungsvereinbarung",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "812-001",
-   "path": "812-001",
+   "path": "8/812-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Verkehr mit Heilmitteln",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "814-101-stkb-abfall",
-   "path": "814-101-stkb-abfall",
+   "path": "8/814-101-stkb-abfall",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "814-311-stkb-abwasser",
-   "path": "814-311-stkb-abwasser",
+   "path": "8/814-311-stkb-abwasser",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Abwasserbehandlung und Gebührenbezug",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "814-801",
-   "path": "814-801",
+   "path": "8/814-801",
    "id": "cGS, Beschluss vom 2008-09-09",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Vollzug der Chemikaliengesetzgebung",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "814-911",
-   "path": "814-911",
+   "path": "8/814-911",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Appenzell A.Rh. und Appenzell I.Rh. über Bau und Betrieb einer regionalen Multikomponentendeponie",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "817-212-stkb-vet",
-   "path": "817-212-stkb-vet",
+   "path": "8/817-212-stkb-vet",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Entschädigungen und Gebühren im Veterinärwesen",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "817-401-stkb-laborgebuhren",
-   "path": "817-401-stkb-laborgebuhren",
+   "path": "8/817-401-stkb-laborgebuhren",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Gebührentarif für das Interkantonale Labor",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "818-101",
-   "path": "818-101",
+   "path": "8/818-101",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Bekämpfung übertragbarer Krankheiten des Menschen",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "821-001",
-   "path": "821-001",
+   "path": "8/821-001",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "821-002-nav-hw",
-   "path": "821-002-nav-hw",
+   "path": "8/821-002-nav-hw",
    "id": "cGS, Beschluss vom 2018-04-17",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitsverhältnisse",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "822-004",
-   "path": "822-004",
+   "path": "8/822-004",
    "id": "cGS, Beschluss vom 1955-02-15",
    "eli": null,
    "title": "Vertrag zwischen dem Kanton Appenzell I.Rh. nachfolgend Kanton genannt einerseits, und dem Schweizerischen Acetylen-Verein, mit Sitz in Basel nachfolgend Acetylen-Verein genannt andererseits,",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "823-302",
-   "path": "823-302",
+   "path": "8/823-302",
    "id": "cGS, Beschluss vom 2007-12-18",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Entsendung und die Schwarzarbeit",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "831-011",
-   "path": "831-011",
+   "path": "8/831-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Verwaltungskostenbeiträge in der Alters- und Hinterlassenenversicherung",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "831-101",
-   "path": "831-101",
+   "path": "8/831-101",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Geschäftsführung der kantonalen Ausgleichskasse",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "831-211-stkb-gel",
-   "path": "831-211-stkb-gel",
+   "path": "8/831-211-stkb-gel",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "832-011-stkb-versicherungspflicht",
-   "path": "832-011-stkb-versicherungspflicht",
+   "path": "8/832-011-stkb-versicherungspflicht",
    "id": "cGS 2019-34",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Kontrolle der Einhaltung der Versicherungspflicht",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "832-012-stkb-zulassung-okp",
-   "path": "832-012-stkb-zulassung-okp",
+   "path": "8/832-012-stkb-zulassung-okp",
    "id": "cGS 2021-48",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Zulassung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "832-500",
-   "path": "832-500",
+   "path": "8/832-500",
    "id": null,
    "eli": null,
    "title": "Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "832-501-stkb-ipv",
-   "path": "832-501-stkb-ipv",
+   "path": "8/832-501-stkb-ipv",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "832-801",
-   "path": "832-801",
+   "path": "8/832-801",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss zum Bundesgesetz über die Unfallversicherung",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "836-011-stkb-fz",
-   "path": "836-011-stkb-fz",
+   "path": "8/836-011-stkb-fz",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Beiträge an die Aufwendungen für die Ausrichtung der Familienzulagen",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "837-101",
-   "path": "837-101",
+   "path": "8/837-101",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Organisation und die Zuständigkeit der öffentlichen Arbeitslosenkasse",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "837-501",
-   "path": "837-501",
+   "path": "8/837-501",
    "id": "cGS, Beschluss vom 2005-08-30",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die regionale Arbeitsvermittlung",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "850-511",
-   "path": "850-511",
+   "path": "8/850-511",
    "id": "cGS, Beschluss vom 2011-08-29",
    "eli": null,
    "title": "Standeskommissionsbeschluss betreffend den Fonds für soziale Härtefälle und besondere Förderbedürfnisse",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "900-011",
-   "path": "900-011",
+   "path": "9/900-011",
    "id": "cGS, Beschluss vom 2013-01-15",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds Wirtschaftsförderung Landwirtschaft",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "900-012-stkb-wifo",
-   "path": "900-012-stkb-wifo",
+   "path": "9/900-012-stkb-wifo",
    "id": "cGS, Beschluss vom 2016-11-22",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Wirtschaftsförderung",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "900-300",
-   "path": "900-300",
+   "path": "9/900-300",
    "id": null,
    "eli": null,
    "title": "Landsgemeindebeschluss betreffend Erteilung eines Kredites für den Erwerb von Grundstücken durch den Kanton",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "910-211",
-   "path": "910-211",
+   "path": "9/910-211",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über Qualität und Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "910-212-stkb-herdenschutz",
-   "path": "910-212-stkb-herdenschutz",
+   "path": "9/910-212-stkb-herdenschutz",
    "id": "cGS 2024-8",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den kantonalen Herdenschutz",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "913-011",
-   "path": "913-011",
+   "path": "9/913-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für finanzielle Unterstützung der Landwirtschaft",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "913-021-stkb-bvu",
-   "path": "913-021-stkb-bvu",
+   "path": "9/913-021-stkb-bvu",
    "id": "cGS 2020-44",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Verordnung über Beiträge an den Unterhalt von Strassen und Seilbahnen",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "916-131",
-   "path": "916-131",
+   "path": "9/916-131",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Bekämpfung des Feuerbrandes",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "916-351",
-   "path": "916-351",
+   "path": "9/916-351",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Benutzung der Marke «Appenzeller Milch»",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "916-421-stkb-tgv",
-   "path": "916-421-stkb-tgv",
+   "path": "9/916-421-stkb-tgv",
    "id": "cGS 2025-7",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Tiergesundheitsverordnung",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "916-611-stkb-weinv",
-   "path": "916-611-stkb-weinv",
+   "path": "9/916-611-stkb-weinv",
    "id": "cGS 2022-31",
    "eli": null,
    "title": "Standeskommissionsbeschluss zur Weinverordnung",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "921-910",
-   "path": "921-910",
+   "path": "9/921-910",
    "id": "cGS ---",
    "eli": null,
    "title": "Errichtung der Stiftung «Interkantonale Försterschule Maienfeld»",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "921-911",
-   "path": "921-911",
+   "path": "9/921-911",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss betreffend den Beitritt zur Stiftung «Interkantonale Försterschule Maienfeld»",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "921-912-ifm",
-   "path": "921-912-ifm",
+   "path": "9/921-912-ifm",
    "id": "cGS, Beschluss vom 1990-05-04",
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "922-011-hegereglement",
-   "path": "922-011-hegereglement",
+   "path": "9/922-011-hegereglement",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Hege des Wildes",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "922-101",
-   "path": "922-101",
+   "path": "9/922-101",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Jagdprüfung",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "922-102-stkb-jagd",
-   "path": "922-102-stkb-jagd",
+   "path": "9/922-102-stkb-jagd",
    "id": "cGS 2021-19",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Jagd",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "922-103-stkb-steinbocke",
-   "path": "922-103-stkb-steinbocke",
+   "path": "9/922-103-stkb-steinbocke",
    "id": "cGS 2022-1",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Regulierung von Steinböcken",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "922-201",
-   "path": "922-201",
+   "path": "9/922-201",
    "id": "cGS, Beschluss vom 2015-06-30",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Treffsicherheitsnachweis",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "922-301-wildschadenreglement",
-   "path": "922-301-wildschadenreglement",
+   "path": "9/922-301-wildschadenreglement",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Verhütung und Vergütung von Wildschaden",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "922-911",
-   "path": "922-911",
+   "path": "9/922-911",
    "id": "cGS, Beschluss vom 1955-09-26",
    "eli": null,
    "title": "Vereinbarung über die Ausübung der Jagd in der Gemeinde Reute und im Bezirk Oberegg",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "923-011",
-   "path": "923-011",
+   "path": "9/923-011",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fischereifonds",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "923-012",
-   "path": "923-012",
+   "path": "9/923-012",
    "id": "cGS, Beschluss vom 2006-11-21",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "923-013-stkb-fischerei",
-   "path": "923-013-stkb-fischerei",
+   "path": "9/923-013-stkb-fischerei",
    "id": "cGS 2020-3",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Fischerei",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "923-911",
-   "path": "923-911",
+   "path": "9/923-911",
    "id": "cGS, Beschluss vom 1980-03-24",
    "eli": null,
    "title": "Vereinbarung über die Fischerei in den Grenzgewässern",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "935-111-stkb-tourismusforderung",
-   "path": "935-111-stkb-tourismusforderung",
+   "path": "9/935-111-stkb-tourismusforderung",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fonds für die Tourismusförderung",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "935-301",
-   "path": "935-301",
+   "path": "9/935-301",
    "id": "cGS, Beschluss vom 2009-08-10",
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Fähigkeitsausweis für den Wirteberuf",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "935-512",
-   "path": "935-512",
+   "path": "9/935-512",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Sportfonds",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "935-530",
-   "path": "935-530",
+   "path": "9/935-530",
    "id": "cGS, Beschluss vom 2005-01-07",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "935-531",
-   "path": "935-531",
+   "path": "9/935-531",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "935-533",
-   "path": "935-533",
+   "path": "9/935-533",
    "id": "cGS, Beschluss vom 1937-05-26",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "935-534",
-   "path": "935-534",
+   "path": "9/935-534",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "935-540-gsk",
-   "path": "935-540-gsk",
+   "path": "9/935-540-gsk",
    "id": "cGS 2020-57",
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "935-541-gsk",
-   "path": "935-541-gsk",
+   "path": "9/935-541-gsk",
    "id": "cGS 2020-53",
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "935-545-ikv-2020",
-   "path": "935-545-ikv-2020",
+   "path": "9/935-545-ikv-2020",
    "id": "cGS 2020-55",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "935-546",
-   "path": "935-546",
+   "path": "9/935-546",
    "id": "cGS 2020-54",
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 20. Mai 2019",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "943-010-ivth",
-   "path": "943-010-ivth",
+   "path": "9/943-010-ivth",
    "id": "cGS, Beschluss vom 1998-10-23",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "943-011-ivth",
-   "path": "943-011-ivth",
+   "path": "9/943-011-ivth",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "963-111",
-   "path": "963-111",
+   "path": "9/963-111",
    "id": "cGS, Beschluss vom 2006-02-07",
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Verwendung des Feuerwehrfonds",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "963-112",
-   "path": "963-112",
+   "path": "9/963-112",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über die Feuerwehrersatzabgabe",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "963-113",
-   "path": "963-113",
+   "path": "9/963-113",
    "id": "cGS 2022-35",
    "eli": null,
    "title": "Kaminfegerordnung",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "963-401",
-   "path": "963-401",
+   "path": "9/963-401",
    "id": null,
    "eli": null,
    "title": "Standeskommissionsbeschluss über den Elementarschaden-Hilfsfonds",
